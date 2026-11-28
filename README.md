@@ -2,14 +2,14 @@
 
 Ứng dụng quản lý hóa đơn và khách hàng sử dụng Next.js App Router, Neon Postgres, Server Actions có xử lý lỗi, Accessibility và xác thực bằng Session cookie (`jose`).
 
-- **Bản deploy Vercel:** _(chưa có URL sau khi deploy)_ 
+- **Bản deploy Vercel:** https://k20-day48-nextjs-invoice-auth-o19h.vercel.app
 
 ## 1. Cài đặt
 
 Clone repository và cài đặt các gói phụ thuộc bằng `pnpm`:
 
 ```bash
-git clone <URL_REPO_GITHUB>
+git clone https://github.com/SonCryptoz/k20-day48-nextjs-invoice-auth.git
 cd k20-day48-nextjs-invoice-auth
 pnpm install
 ```
@@ -17,7 +17,7 @@ pnpm install
 ## 2. Cấu hình Database Neon
 
 1. Tạo database Neon Postgres và chạy file `db.sql` (schema 4 khách hàng và 12 hóa đơn mẫu).
-2. File `db.sql` đã chứa toàn bộ schema, dữ liệu hóa đơn/kách hàng mẫu và tài khoản mẫu. Chỉ cần chạy toàn bộ file trong Neon SQL Editor.
+2. File `db.sql` đã chứa toàn bộ schema, dữ liệu hóa đơn/khách hàng mẫu và tài khoản mẫu. Chỉ cần chạy toàn bộ file trong Neon SQL Editor.
 
 Nếu muốn chạy riêng các lệnh nâng cấp cột `invoices.id` sang `UUID` trên một database đã tồn tại, dùng:
 
